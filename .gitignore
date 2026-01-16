@@ -1,0 +1,23 @@
+# --- UiPath Ignored Files ---
+
+# Configuración específica del usuario
+.local/
+.settings/
+.tmh/
+
+# Archivos de compilación y temporales
+.objects/
+*~
+*.swp
+
+# Paquetes NuGet descargados
+packages/
+*.nupkg
+
+# Logs de ejecución
+*.log
+trace/
+
+# Archivos de recuperación de Excel temporales
+~$*.xlsx
+~$*.xls

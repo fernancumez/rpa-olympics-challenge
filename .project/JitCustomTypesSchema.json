@@ -1,0 +1,39 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|u8DMK41KTSmhWZMY9D91caWNYMR9IPvfj9iUnXmEkM",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Nation",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Gold",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Silver",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Bronze",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|pwp5tkbnMHJzcLtYblS1urlC4IioI83VmHOYEABA",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    }
+  ]
+}
